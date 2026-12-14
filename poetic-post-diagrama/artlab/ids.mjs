@@ -1,0 +1,6 @@
+// node ids.mjs <docPrefixo> <pagina> <board>  -> auditoria: ids dos slides, fonte < 24, texto fora de 80..1000
+import { abrir } from "./mcp.mjs"; const [pref, pg, bd] = process.argv.slice(2); const m = await abrir(); const d = (await m.call("list_documents")).documents.find(x => x.name.startsWith(pref)); const p = d.pages.find(x => x.name === pg); const q = { document_id: d.id, page_id: p.id };
+const t = await m.call("node_tree", { ...q, id: bd, depth: 12 }); const out = []; const achar = n => { if (!n) return; const a = Array.isArray(n) ? n : [n]; for (const k of a) { if (k.name === "Slide") out.push(k); else achar(k.children); } }; achar(t.tree ?? t.root ?? t);
+console.log(out.map(k => k.id).join(" ")); const tx = (k, l = []) => { if (k.type === "TEXT") l.push(k); (k.children || []).forEach(c => tx(c, l)); return l; };
+for (const s of out) { const b = await m.call("node_bounds", { ...q, id: s.id }); const B = b.bounds || b; for (const k of tx(s)) { const c = await m.call("node_bounds", { ...q, id: k.id }); const C = c.bounds || c; const x = (C.x ?? C.left) - (B.x ?? B.left), y = (C.y ?? C.top) - (B.y ?? B.top); if (x < 70 || x + C.width > 1010 || y < 40 || y + C.height > 1045) console.log("FORA", s.id, k.id, Math.round(x), Math.round(y), Math.round(C.width), Math.round(C.height), (k.text || k.name || "").slice(0, 40)); } }
+await m.fechar();

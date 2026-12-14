@@ -1,0 +1,15 @@
+CHECAGEM CONTRA O LIVRO
+
+OK · "O LTV é um número importante mas, de certa forma, é uma média, e as médias muitas vezes enganam"; o RFM estima o valor de cada cliente (p. 174).
+
+OK · R recência, F frequência, M valor monetário; notas de 1 a 5 (p. 174).
+
+OK · VIPs = melhores indicadores; piores = alto risco de abandonar; usar os VIPs no remarketing e no lookalike; colocar mais clientes no quadrante VIP = mais LTV (p. 175).
+
+NOTA · Novo e Passivo são leitura dos eixos da figura da p. 175 (o texto não define esses dois).
+
+OK · Cliente que volta depende de novo investimento de aquisição: "se assemelhará a um novo cliente e um novo CAC" (p. 176).
+
+OK · App de transporte: vinte dias sem usar pode ser churn; em assinatura o cálculo é simples; cada negócio define a métrica de corte (p. 176).
+
+NOTA · Os percentuais da figura do RFM (em euro, de outra base) não foram usados. Nos cards a sigla virou RFV (Recência, Frequência, Valor), como na Mesa de CRM da V4 (base de nov/2026).

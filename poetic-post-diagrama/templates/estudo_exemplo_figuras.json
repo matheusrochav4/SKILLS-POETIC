@@ -1,0 +1,26 @@
+{
+ "tipo": "figuras",
+ "codigo": "01",
+ "titulo": "Método e visão",
+ "acento": "Introdução e Cap. 4",
+ "sub": "De onde vem o Método V4 e por que o funil linear acabou.",
+ "por_linha": 4,
+ "figuras": [
+  {"nome": "p20", "img": "../estudos/livros/cientista_do_marketing/figuras/p020_1.jpeg", "local": "PDF p. 20 · Introdução", "conceito": "Os 4 pilares do Método V4",
+   "mostra": "Tráfego, Engajamento, Conversão e Retenção em sequência, numerados de 1 a 4.",
+   "fonte": "É o roteiro do processo de vendas: atrair, engajar com conteúdo, converter e fazer comprar de novo. Os capítulos 6 a 9 são um pilar cada.",
+   "aproveitar": "Capa-mãe da série \"dicionário do empresário\": cada pilar vira um carrossel. \"O que é o Método V4, afinal?\""},
+  {"nome": "p75", "img": "../estudos/livros/cientista_do_marketing/figuras/p075_1.jpeg", "local": "PDF p. 75 · Cap. 4 Cientista do Marketing Digital", "conceito": "Anatomia do marketing",
+   "mostra": "Um corpo: o cérebro é o marketing, a cabeça é a pesquisa, braço direito = praça, braço esquerdo = produto, tronco = preço, pernas = promoção.",
+   "fonte": "Explica que o marketing comanda as outras competências (são os 4Ps). Abre a ideia do profissional generalista.",
+   "aproveitar": "\"Marketing é só post?\" O diagrama já está pronto; é só redesenhar no papel com 2 exemplos de empresa."},
+  {"nome": "p76", "img": "../estudos/livros/cientista_do_marketing/figuras/p076_1.jpeg", "local": "PDF p. 76 · Cap. 4", "conceito": "O funil tradicional",
+   "mostra": "Funil de 4 faixas: consciência, interesse, decisão, ação.",
+   "fonte": "O processo linear da era da TV (atrair, converter, relacionar, vender). Logo depois o Dener diz: \"o funil tradicional de vendas morreu\".",
+   "aproveitar": "Usar em par com o labirinto da p. 77: antes x depois."},
+  {"nome": "p77", "img": "../estudos/livros/cientista_do_marketing/figuras/p077_1.jpeg", "local": "PDF p. 77 · Cap. 4", "conceito": "O labirinto do marketing não linear",
+   "mostra": "O consumidor passa por TV, rede social, conteúdo, busca e indicação num labirinto até virar cliente ou influenciador.",
+   "fonte": "Apresenta o maior problema do marketing não linear: a atribuição. Não dá pra saber qual canal trouxe a venda.",
+   "aproveitar": "\"Qual canal trouxe a venda? Nenhum sozinho.\""}
+ ]
+}

@@ -1,0 +1,18 @@
+Seu CAC provavelmente é maior do que aparece no painel de anúncios.
+
+CAC é o Custo de Aquisição de Cliente: quanto custa trazer cada cliente novo. O erro mais comum é calcular só com o gasto em mídia. A conta completa soma o custo de marketing (mídia e anúncios) com o custo de venda (comissão de vendedores) e divide pelo número de clientes novos do mesmo período.
+
+Um exemplo: um e-commerce de calçados investe R$ 10 mil em mídia no mês, paga R$ 8 mil de comissão e conquista 376 clientes novos. R$ 18 mil ÷ 376 = R$ 47,87 por cliente.
+
+Se a conta considerasse só a mídia, o CAC seria R$ 26,60. A diferença é de 80%. É esse número bonito demais que faz muita empresa achar que está lucrando quando não está.
+
+Outra empresa investe R$ 6 mil em um trimestre e conquista 60 clientes: CAC de R$ 100. A conta é simples, desde que todos os custos entrem nela.
+
+A parte curiosa: CAC baixo nem sempre é bom sinal. O canal mais barato pode trazer justamente o cliente que compra pouco e some. Quando isso acontece, o LTV (o quanto o cliente deixa durante todo o relacionamento) cai junto. Por isso a conta certa não para no CAC: é o ROI de cada canal, LTV ÷ CAC, canal por canal.
+
+Resumo: CAC não é o custo do anúncio. É quanto custa cada cliente novo.
+
+Quer fazer essa conta no seu negócio? O material gratuito Plano de ROI traz os 5 indicadores essenciais (CAC, margem de contribuição, LTV, ROAS e ROI) com a fórmula de cada um, a Calculadora de ROI pra descobrir se a sua empresa dá lucro ou prejuízo e a planilha de DRE completa, com aula em vídeo.
+
+Acesse o Plano de ROI: https://www.v4company.com/recursos/materiais-ricos/plano-de-roi
+O link também está fixado no primeiro comentário.

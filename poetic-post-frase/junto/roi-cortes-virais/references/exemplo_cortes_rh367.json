@@ -1,0 +1,288 @@
+{
+ "cortes": [
+  {
+   "n": "01",
+   "nome": "So o caixa da Havan da 1 bilhao por ano",
+   "arquetipo": "1 Choque + 2 Utilidade",
+   "teto": "universal (Havan, Magalu, varejo)",
+   "gancho": "marca de massa + numero (Havan: o caixa sozinho rende quase 1 bi de lucro por ano)",
+   "rationale": "choque com utilidade. ABRE na Havan abrindo 200 lojas e no caixa que sozinho rende quase 1 bilhao de lucro por ano, podia ser um dos melhores fundos. O CENARIO: o Mercado Livre esta tomando mercado da Magalu, mas loja fisica tem diferencial. A PROVA: a Havan e tres a quatro vezes melhor que Magalu e Casas Bahia, com lucro gigantesco, porque entendeu o cliente e nao alavanca com divida. A UTILIDADE: o varejo de cidade pequena, a otica do interior que apanha do online, tem o contato com o cliente. FECHO: isso vem de ser empresa de dono, com objetivo claro.",
+   "headlines": [
+    "SÓ O CAIXA DA HAVAN DÁ 1 BILHÃO POR ANO",
+    "POR QUE A HAVAN LUCRA MAIS QUE A MAGALU?",
+    "A HAVAN É 3X MELHOR QUE A MAGALU",
+    "O SEGREDO DA HAVAN QUE A MAGALU NÃO TEM",
+    "LOJA FÍSICA AINDA GANHA DO MERCADO LIVRE?"
+   ],
+   "blocos": [
+    {
+     "ancora": "a Havan Brilhando, abrindo",
+     "fim": "abrindo a 200 lojas",
+     "hint": [
+      3628,
+      3636
+     ]
+    },
+    {
+     "src": [
+      3658.9,
+      3665.5
+     ]
+    },
+    {
+     "ancora": "o Mercado Livre hoje tá roubando",
+     "fim": "um baita dum diferencial competitivo",
+     "hint": [
+      3618,
+      3630
+     ]
+    },
+    {
+     "ancora": "É, mas três vezes melhor do que uma Magalu",
+     "fim": "eu acho que era a comparação",
+     "hint": [
+      3638,
+      3644
+     ]
+    },
+    {
+     "src": [
+      3644.65,
+      3655.41
+     ]
+    },
+    {
+     "src": [
+      3685.95,
+      3696.2
+     ]
+    },
+    {
+     "src": [
+      3696.4,
+      3712.1
+     ]
+    },
+    {
+     "src": [
+      3668.15,
+      3674.85
+     ]
+    }
+   ]
+  },
+  {
+   "n": "02",
+   "nome": "O Nubank nasceu porque o Itau nao teve coragem",
+   "arquetipo": "1 Choque + 3 Identidade",
+   "teto": "universal (Nubank, Itau, cartao)",
+   "gancho": "marca de massa + polemica (o Itau recusou o produto que virou o Nubank)",
+   "rationale": "choque com identidade. ABRE no Itau: eu nao vou matar o meu proprio business, nao tiveram coragem de fazer la dentro. A HISTORIA: o David Velez vem da Sequoia, ve o mercado financeiro concentrado em quatro bancos, chega no cartao porque a Cristina Junqueira trabalhava nos cartoes do Itau e queria lancar la dentro credito mais barato pro jovem. A VIRADA: ela viu a oportunidade. A EXECUCAO: comecaram pequeno, com universitario que nao conseguia cartao. PAYOFF: de 2017 pra 2020 passaram de 1 pra 20 milhoes de clientes.",
+   "headlines": [
+    "O NUBANK NASCEU PORQUE O ITAÚ NÃO TEVE CORAGEM",
+    "O ITAÚ RECUSOU O PRODUTO QUE VIROU O NUBANK",
+    "COMO O NUBANK FOI DE 1 PRA 20 MILHÕES",
+    "A IDEIA QUE O ITAÚ JOGOU FORA",
+    "POR QUE O ITAÚ NÃO CRIOU O NUBANK?"
+   ],
+   "blocos": [
+    {
+     "src": [
+      3380.33,
+      3389.8
+     ]
+    },
+    {
+     "src": [
+      3317.75,
+      3325.3
+     ]
+    },
+    {
+     "ancora": "o mercado financeiro era muito concentrado",
+     "fim": "deve ter algo aqui bom",
+     "hint": [
+      3340,
+      3350
+     ]
+    },
+    {
+     "ancora": "Pensaram um monte de jeito",
+     "fim": "fazer um produto lá dentro",
+     "hint": [
+      3352,
+      3366
+     ]
+    },
+    {
+     "src": [
+      3371.9,
+      3379.85
+     ]
+    },
+    {
+     "src": [
+      3389.8,
+      3391.87
+     ]
+    },
+    {
+     "src": [
+      3440.1,
+      3450.3
+     ]
+    },
+    {
+     "src": [
+      3472.85,
+      3477.8
+     ]
+    },
+    {
+     "src": [
+      3483.54,
+      3486.7
+     ]
+    }
+   ]
+  },
+  {
+   "n": "03",
+   "nome": "Sua empresa nao vale o que ela fatura",
+   "arquetipo": "2 Utilidade + 1 Choque",
+   "teto": "medio-universal (empresario, venda da empresa)",
+   "gancho": "numero contraintuitivo (fatura 100 milhoes, vale 100 milhoes? nao)",
+   "rationale": "utilidade com choque. ABRE no erro: minha empresa fatura 100 milhoes, vale 100 milhoes. O PORQUE: tem empresario que nao sabe nem o que e EBITDA, e quem vendeu mal fica quieto, entao a regua sobe. A CONTA: quase 20% de imposto na venda, de 100 cai pra 70, o problema e quando cai pra 40. O DADO: 74% dos deals com carta de intencao caem na auditoria por falta de preparo. A UTILIDADE: os tres fatores que mais derrubam o valuation (dependencia do dono, relatorios, concentracao de cliente).",
+   "headlines": [
+    "SUA EMPRESA NÃO VALE O QUE ELA FATURA",
+    "FATURA 100 MILHÕES E NÃO VALE 100 MILHÕES",
+    "74% DAS VENDAS DE EMPRESA DÃO ERRADO",
+    "O QUE DERRUBA O VALOR DA SUA EMPRESA",
+    "QUANTO VALE A SUA EMPRESA DE VERDADE?"
+   ],
+   "blocos": [
+    {
+     "ancora": "Ah, minha empresa fatura 100 milhões",
+     "fim": "Opa, pera aí",
+     "hint": [
+      2494,
+      2502
+     ]
+    },
+    {
+     "ancora": "tem empresário que não sabe nem o que que é EBITDA",
+     "fim": "vale um faturamento",
+     "hint": [
+      2489,
+      2497
+     ]
+    },
+    {
+     "ancora": "As pessoas que vendem a empresa muito bem",
+     "fim": "Então a régua sobe dos valores da empresa",
+     "hint": [
+      2503,
+      2516
+     ]
+    },
+    {
+     "ancora": "E ainda tem o ponto que cê tem que vai pagar",
+     "fim": "de, de imposto",
+     "hint": [
+      2521,
+      2532
+     ]
+    },
+    {
+     "src": [
+      2540.25,
+      2543.89
+     ]
+    },
+    {
+     "src": [
+      2544.95,
+      2548.6
+     ]
+    },
+    {
+     "ancora": "O comprador falou um preço",
+     "fim": "Por conta de preparação",
+     "hint": [
+      2675,
+      2693
+     ]
+    },
+    {
+     "ancora": "o que mais reduz o valuation na empresa",
+     "fim": "E o terceiro é concentração de cliente",
+     "hint": [
+      1615,
+      1632
+     ]
+    }
+   ]
+  },
+  {
+   "n": "04",
+   "nome": "Ele recusou investir num negocio que hoje vale bilhoes",
+   "arquetipo": "3 Identidade + 1 Choque",
+   "teto": "medio (startup, etica, bilhoes)",
+   "gancho": "numero + arrependimento (hoje vale alguns bilhoes de dolares, a gente poderia ter investido)",
+   "rationale": "identidade com choque. ABRE no fim: hoje vale alguns bilhoes de dolares o negocio que a gente poderia ter investido. A HISTORIA: a Motu aluga moto pra entregador; um moleque de Curitiba comprou as primeiras motos com a propria grana. O DILEMA: o Nardon estava na Rappi e recusou por etica, conflito de interesse, mesmo ganhando com isso. O DESFECHO: o time nao quis investir e ele nao foi sozinho. FECHO: uma participacao relevante por muito pouco dinheiro.",
+   "headlines": [
+    "ELE RECUSOU UM INVESTIMENTO QUE HOJE VALE BILHÕES",
+    "O ERRO DE BILHÕES DO BRUNO NARDON",
+    "ELE DISSE NÃO POR ÉTICA E PERDEU BILHÕES",
+    "A STARTUP QUE ELE DEIXOU PASSAR",
+    "ÉTICA OU DINHEIRO? ELE ESCOLHEU A ÉTICA"
+   ],
+   "blocos": [
+    {
+     "src": [
+      3913.75,
+      3918.75
+     ]
+    },
+    {
+     "ancora": "Motu, sabe a Motu?",
+     "fim": "ela aluga moto pra entregador",
+     "hint": [
+      3815,
+      3823
+     ]
+    },
+    {
+     "ancora": "E era um negócio que o",
+     "fim": "tava quase acabando",
+     "hint": [
+      3822,
+      3836
+     ]
+    },
+    {
+     "ancora": "Daí eu conheci ele, eu ainda tava na Rappi",
+     "fim": "não acho justo e certo",
+     "hint": [
+      3835,
+      3871
+     ]
+    },
+    {
+     "ancora": "o time não quis investir",
+     "fim": "porque eu tenho conflito de interesse",
+     "hint": [
+      3904,
+      3914
+     ]
+    },
+    {
+     "src": [
+      3918.9,
+      3922.35
+     ]
+    }
+   ]
+  }
+ ]
+}

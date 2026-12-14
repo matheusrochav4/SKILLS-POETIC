@@ -1,0 +1,10 @@
+{
+ "plano-de-roi": {"titulo": "Plano de ROI", "tag": "Estratégia", "tipo": "GUIA", "tempo": "5 MIN", "img": "./images/materiais/plano-de-roi.png",
+  "desc": "Calcule e comprove o retorno sobre investimento das suas ações de marketing com uma metodologia prática e direta."},
+ "o-mapa-da-atencao-2026": {"titulo": "O Mapa da Atenção 2026", "tag": "Conteúdo", "tipo": "GUIA", "tempo": "6 MIN", "img": "./images/materiais/o-mapa-da-atencao-2026.png",
+  "desc": "Descubra os canais e formatos que vão dominar a atenção do seu público em 2026 e monte sua estratégia com antecedência."},
+ "venda-para-o-publico-certo": {"titulo": "Venda para o Público Certo", "tag": "Produto", "tipo": "GUIA", "tempo": "3 MIN", "img": "./images/materiais/venda-para-o-publico-certo.png",
+  "desc": "Metodologia para identificar, qualificar e comunicar com o cliente ideal do seu produto ou serviço."},
+ "domine-o-digital": {"titulo": "Domine o Digital", "tag": "Digital", "tipo": "GUIA", "tempo": "4 MIN", "img": "./images/materiais/domine-o-digital.png",
+  "desc": "Os 5 passos para vender no digital: um guia prático pra estruturar sua presença online e começar a gerar vendas."}
+}

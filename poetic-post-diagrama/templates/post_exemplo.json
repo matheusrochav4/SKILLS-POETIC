@@ -1,0 +1,337 @@
+{
+ "codigo": "TESTE",
+ "titulo": "Todos os formatos do construtor",
+ "sub": "Post de teste da skill POETIC - POST DIAGRAMA: um card de cada tipo. Conteúdo tirado dos posts C01, C04, C05, C06, C09 (Cientista do Marketing).",
+ "cards": [
+  {
+   "tipo": "capa",
+   "rotulo": "capa",
+   "title": [
+    [
+     "Nem todo cliente"
+    ],
+    [
+     "vale o",
+     {
+      "t": "mesmo.",
+      "tag": true
+     }
+    ]
+   ],
+   "w": 760,
+   "h": 560,
+   "desenho": "var g=['#E50914','#BDBDBD','#D4D4D4','#050505'],t=['VIP','PASSIVO','NOVO','SOB RISCO'];for(var i=0;i<4;i++){var x=150+(i%2)*290,y=20+Math.floor(i/2)*230;H.rect(D,x,y,290,230,g[i]);H.lbl(D,t[i],x+145,y+98,{al:'center',b:true,fs:32,c:i===2?'#050505':'#FFFFFF',w:280});}H.rect(D,140,10,4,470,'#050505');H.rect(D,140,476,600,4,'#050505');H.lbl(D,'compra\\nmuito',128,24,{al:'right',fs:26,c:'#606060',w:120});H.lbl(D,'compra\\npouco',128,404,{al:'right',fs:26,c:'#606060',w:120});H.lbl(D,'comprou há pouco',150,494,{fs:26,c:'#606060',w:300});H.lbl(D,'faz tempo',740,494,{al:'right',fs:26,c:'#606060',w:200});",
+   "rodape": [
+    [
+     "R recência · F frequência · V valor"
+    ],
+    [
+     "nota de 1 a 5 em cada uma"
+    ]
+   ]
+  },
+  {
+   "tipo": "frase",
+   "rotulo": "ideia",
+   "linhas": [
+    [
+     "O LTV é uma média."
+    ],
+    [
+     "E médias",
+     {
+      "t": "enganam."
+     }
+    ]
+   ],
+   "sub": [
+    [
+     "O RFV olha cliente por cliente."
+    ]
+   ]
+  },
+  {
+   "tipo": "colunas",
+   "rotulo": "a conta",
+   "title": [
+    [
+     "E-commerce de",
+     {
+      "t": "calçados"
+     }
+    ]
+   ],
+   "L": {
+    "h": "Só mídia",
+    "sub": "o jeito comum",
+    "bar": [
+     [
+      "R$ 10 mil",
+      130,
+      "dk"
+     ]
+    ],
+    "rows": [
+     [
+      "clientes novos",
+      "376"
+     ]
+    ],
+    "big": "R$ 26,60",
+    "bigsub": "CAC"
+   },
+   "R": {
+    "h": "Mídia + comissão",
+    "sub": "o jeito certo",
+    "bar": [
+     [
+      "R$ 8 mil",
+      104,
+      "r"
+     ],
+     [
+      "R$ 10 mil",
+      130,
+      "dk"
+     ]
+    ],
+    "rows": [
+     [
+      "clientes novos",
+      "376"
+     ]
+    ],
+    "big": "R$ 47,87",
+    "bigsub": "CAC"
+   },
+   "rodape": [
+    [
+     {
+      "t": "80% a mais"
+     },
+     "do que parecia"
+    ]
+   ]
+  },
+  {
+   "tipo": "bloco",
+   "modo": "metade",
+   "rotulo": "atribuição",
+   "title": [
+    [
+     "O problema da",
+     {
+      "t": "atribuição"
+     }
+    ]
+   ],
+   "secoes": [
+    {
+     "rot": "Quem construiu a venda",
+     "chips": [
+      "TV",
+      "rede social",
+      "Google"
+     ],
+     "linhas": [
+      [
+       "A jornada inteira."
+      ]
+     ]
+    },
+    {
+     "rot": "Quem leva o crédito",
+     "chips": [
+      {
+       "t": "TV",
+       "off": true
+      },
+      {
+       "t": "rede social",
+       "off": true
+      },
+      {
+       "t": "Google",
+       "red": true
+      }
+     ],
+     "linhas": [
+      [
+       "Uma plataforma só."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "bloco",
+   "modo": "linha",
+   "dark": true,
+   "rotulo": "uma ou várias",
+   "title": [
+    [
+     "Quantas",
+     {
+      "t": "fontes"
+     },
+     "de venda?"
+    ]
+   ],
+   "secoes": [
+    {
+     "rot": "Uma fonte só",
+     "linhas": [
+      [
+       "Se algo der errado,"
+      ],
+      [
+       "o negócio fica em risco."
+      ]
+     ]
+    },
+    {
+     "rot": "Várias fontes",
+     "linhas": [
+      [
+       "Se uma cai, as outras"
+      ],
+      [
+       "seguram as vendas."
+      ]
+     ],
+     "sub": [
+      [
+       "Nenhuma fonte carrega tudo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "dark": true,
+   "rotulo": "aplicação",
+   "title": [
+    [
+     "Quando um cliente está",
+     {
+      "t": "perdido?"
+     }
+    ]
+   ],
+   "nw": 250,
+   "itens": [
+    {
+     "n": "20 dias",
+     "t": "App de transporte",
+     "d": "sem usar, já pode contar como churn"
+    },
+    {
+     "n": "cancelou",
+     "t": "Assinatura",
+     "d": "o churn é o cancelamento"
+    },
+    {
+     "n": "seu corte",
+     "t": "Seu negócio",
+     "d": "defina o seu critério",
+     "red": true
+    }
+   ]
+  },
+  {
+   "tipo": "fase",
+   "rotulo": "fase 1",
+   "title": [
+    [
+     "Antes de escalar,",
+     {
+      "t": "achar o CAC"
+     }
+    ]
+   ],
+   "total": 4,
+   "ativa": 1,
+   "rot": "Fase 1 · MVP",
+   "texto": "Pelo menos 2 meses de teste, cerca de R$ 500 por semana em mídia.",
+   "sub": "A regra: não esperar resultado. É fase de experimento."
+  },
+  {
+   "tipo": "barras",
+   "rotulo": "setores",
+   "title": [
+    [
+     "Quem segue ativo",
+     {
+      "t": "até o 3º mês"
+     }
+    ]
+   ],
+   "series": [
+    "mês 1",
+    "mês 2",
+    "mês 3"
+   ],
+   "grupos": [
+    {
+     "t": "Turismo e estilo de vida",
+     "v": [
+      66,
+      53,
+      45
+     ]
+    },
+    {
+     "t": "E-commerce e varejo",
+     "v": [
+      44,
+      33,
+      29
+     ]
+    },
+    {
+     "t": "Jogos",
+     "v": [
+      32,
+      19,
+      14
+     ],
+     "red": true
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "rotulo": "material rico",
+   "pergunta": [
+    [
+     "Quer o método por trás"
+    ],
+    [
+     "desses números?"
+    ]
+   ],
+   "material": "plano-de-roi"
+  },
+  {
+   "tipo": "cta_v2",
+   "alt": true,
+   "rotulo": "material rico visual",
+   "pergunta": [
+    [
+     "Quer o método por trás"
+    ],
+    [
+     "desses números?"
+    ]
+   ],
+   "material": "plano-de-roi"
+  }
+ ],
+ "checagem": [
+  "OK · exemplo de item de checagem: dado, página da fonte e conta refeita.",
+  "CORRIGIDO · quando a fonte erra a conta, o card usa a conta certa e a nota fica aqui."
+ ],
+ "nota_descricao": "Só as primeiras ~280 letras aparecem antes do Ler mais.",
+ "descricao": "Texto completo da descrição do post vai aqui."
+}

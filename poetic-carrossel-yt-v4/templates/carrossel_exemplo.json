@@ -1,0 +1,180 @@
+{
+ "slug": "cazetv",
+ "codigo": "DMGlq_OxOjl",
+ "post": "https://www.instagram.com/p/DMGlq_OxOjl/",
+ "titulo_board": "CazéTV V4 · formato tweet",
+ "cards": [
+  {
+   "h": "A CazéTV derrubou a Globo?",
+   "t": "Você piscou e a CazéTV virou o canal oficial da Copa do Mundo 2026 >",
+   "foto": {
+    "nome": "capa",
+    "src": "ref_DMGlq_OxOjl/slides/01.jpg",
+    "cx": 0.5,
+    "cy": 0.4,
+    "origem": "v4: card 1, abaixo do logo e acima do título",
+    "box": [
+     0,
+     120,
+     1080,
+     850
+    ],
+    "altura": 591
+   }
+  },
+  {
+   "t": "A CazéTV acabou de dar o golpe final na Globo, confirmando que irá transmitir todos os jogos da Copa do Mundo FIFA 2026.\n\nO que tornou isso possível? >",
+   "foto": {
+    "nome": "estadio",
+    "src": "ref_DMGlq_OxOjl/slides/02.jpg",
+    "cx": 0.5,
+    "cy": 0.5,
+    "origem": "v4: card 2 (capa do vídeo, 720 px)",
+    "box": [
+     81,
+     442,
+     638,
+     748
+    ],
+    "altura": 556
+   }
+  },
+  {
+   "t": "Quebrar recordes já virou rotina:\n\n• 58 milhões de espectadores na Copa do Mundo 2022, superando Globo e Record em audiência.\n• R$ 11 milhões de patrocínios para a transmissão dos Jogos Olímpicos de Paris.\n• 71 milhões de visualizações em um único dia no YouTube durante as Olimpíadas.\n\nMas como a CazéTV se tornou o novo canal oficial do esporte? >",
+   "foto": {
+    "nome": "casimiro",
+    "src": "ref_DMGlq_OxOjl/slides/03.jpg",
+    "cx": 0.5,
+    "cy": 0.12,
+    "origem": "v4: card 3",
+    "box": [
+     123,
+     777,
+     959,
+     1190
+    ],
+    "altura": 318
+   }
+  },
+  {
+   "t": "01. Personalidade vende mais que formato.\n\nCasimiro não apresenta, ele vive o conteúdo com o público torcedor.\n\nÉ entretenimento autêntico e humano, que cria identificação emocional e entrega uma experiência imersiva e interativa. >",
+   "foto": {
+    "nome": "personalidade",
+    "src": "ref_DMGlq_OxOjl/slides/04.jpg",
+    "cx": 0.5,
+    "cy": 0.3,
+    "origem": "v4: card 4 (capa do vídeo, 720 px)",
+    "box": [
+     369,
+     183,
+     682,
+     753
+    ],
+    "altura": 450,
+    "contain": true
+   }
+  },
+  {
+   "t": "02. Mídia de oportunidade.\n\nA CazéTV cresceu com um modelo completamente diferente de transmissão esportiva, bastidores, cortes e memes.\n\nTudo isso sem cobrar nada, monetizando de forma muito diferente das emissoras comuns.\n\nIsso gerou valor de forma escalável e sem precisar de exclusividade. >",
+   "foto": {
+    "nome": "risada",
+    "src": "ref_DMGlq_OxOjl/slides/05.jpg",
+    "cx": 0.5,
+    "cy": 0.5,
+    "origem": "v4: card 5, foto de baixo (capa do vídeo, 720 px)",
+    "box": [
+     369,
+     470,
+     682,
+     753
+    ],
+    "altura": 344,
+    "contain": true
+   }
+  },
+  {
+   "t": "03. Domínio da nova cultura de consumo.\n\nDiferente dos canais comuns, a CazéTV não se adaptou à internet. Ela nasceu nela.\n\nFala a língua dos memes, dos cortes e dos chats.\n\nPor isso, 62% da audiência tem menos de 34 anos e o canal já ultrapassou 38 milhões de seguidores nas redes sociais. >",
+   "foto": {
+    "nome": "perfis",
+    "src": "ref_DMGlq_OxOjl/slides/06.jpg",
+    "cx": 0.5,
+    "cy": 0.4,
+    "origem": "v4: card 6",
+    "box": [
+     100,
+     860,
+     1000,
+     1330
+    ],
+    "altura": 388
+   }
+  },
+  {
+   "t": "04. Patrocínios integrados.\n\nNa CazéTV, o patrocinador não interrompe. Ele entra no conteúdo e participa da conversa.\n\nÉ por isso que marcas como Itaú, Corona, iFood e Volkswagen investem milhões ali.\n\nPorque a audiência realmente presta atenção.\n\nComo isso muda o marketing? >",
+   "foto": {
+    "nome": "ifood",
+    "src": "ref_DMGlq_OxOjl/video/quadros/07_4.jpg",
+    "cx": 0.5,
+    "cy": 0.45,
+    "origem": "v4: card 7, quadro do vídeo (entregador iFood)",
+    "box": [
+     369,
+     183,
+     682,
+     753
+    ],
+    "altura": 370,
+    "contain": true
+   }
+  },
+  {
+   "t": "A ascensão da CazéTV não é só sobre audiência.\n\nÉ sobre como as pessoas consomem. E como as marcas precisam vender.\n\n• A atenção mudou de lugar.\n• O conteúdo virou produto.\n• Influenciadores viraram canais de mídia.\n• Personalidade venceu o institucional.\n\nSe sua marca ainda vende como se fosse a Globo, vai perder pra quem comunica.\n\nO que aplicar no seu negócio? >",
+   "foto": {
+    "nome": "torcida",
+    "src": "ref_DMGlq_OxOjl/slides/05.jpg",
+    "cx": 0.5,
+    "cy": 0.5,
+    "origem": "v4: card 5, foto de cima",
+    "box": [
+     369,
+     183,
+     682,
+     460
+    ],
+    "motivo": "no card 8 o Casimiro fica atrás do texto",
+    "altura": 258,
+    "contain": true
+   }
+  },
+  {
+   "t": "Anota aí:\n\n1. Crie conteúdo autêntico para conectar genuinamente com o público.\n2. Diversifique suas fontes de receita com patrocínios e branded content.\n3. Ofereça uma experiência interativa para engajar mais profundamente.\n4. Adapte-se rapidamente às tendências digitais onde o público está.\n5. Transforme influenciadores em parceiros para uma comunicação mais próxima.\n\nQuer levar seu marketing para o próximo nível? >",
+   "foto": {
+    "nome": "trofeu",
+    "src": "ref_DMGlq_OxOjl/video/quadros/05_3.jpg",
+    "cx": 0.5,
+    "cy": 0.35,
+    "origem": "v4: card 5, quadro do vídeo",
+    "box": [
+     369,
+     183,
+     682,
+     753
+    ],
+    "motivo": "no card 9 o Casimiro fica atrás da lista",
+    "altura": 246,
+    "contain": true
+   }
+  },
+  {
+   "t": "",
+   "foto": {
+    "nome": "cta",
+    "src": "ref_DMGlq_OxOjl/slides/10.jpg",
+    "cheio": true,
+    "cx": 0.5,
+    "cy": 0.5,
+    "origem": "v4: card final (CTA da V4), arte inteira"
+   }
+  }
+ ]
+}

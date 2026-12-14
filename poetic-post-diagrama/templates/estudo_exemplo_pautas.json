@@ -1,0 +1,16 @@
+{
+ "tipo": "pautas",
+ "codigo": "06",
+ "titulo": "Conceito em diagrama",
+ "acento": "10 pautas V4",
+ "sub": "Uma pauta por conceito forte: o diagrama da fonte, a afirmação da capa, o arco dos cards e o material rico do CTA.",
+ "por_linha": 2,
+ "pautas": [
+  {"img": "../estudos/livros/cientista_do_marketing/figuras/p127_formula_cac.png", "local": "LIVRO p. 127", "capa": "Seu CAC é maior do que parece.",
+   "arco": ["capa: a fórmula do CAC desenhada", "ideia: CAC = marketing + venda, dividido pelos clientes novos", "conta: calçados, R$ 18 mil / 376 = R$ 47,87", "curiosidade: o CAC real fica 80% acima do CAC só de mídia (R$ 26,60)", "síntese: o canal mais barato pode ser o pior"],
+   "material": "Plano de ROI"},
+  {"img": "../estudos/livros/cientista_do_marketing/figuras/p130_1.jpeg", "local": "LIVRO p. 130", "capa": "Seu negócio está em uma destas zonas.",
+   "arco": ["capa: o triângulo das zonas LTV:CAC", "ideia: LTV / CAC diz se o canal se paga", "exemplo: as zonas, do triângulo da morte ao supercrescimento", "virada: dobrar a verba baixa o ROI e sobe a margem", "síntese: a zona muda com a escala"],
+   "material": "Plano de ROI"}
+ ]
+}

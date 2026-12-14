@@ -1,0 +1,6 @@
+{
+ "name": "poetic-flow-cdp",
+ "private": true,
+ "description": "Flow e Instagram por um Chrome próprio via CDP (skill POETIC Carrossel YT V4). npm install pelo configurar.py --instalar.",
+ "dependencies": { "playwright-core": "^1.59.0" }
+}

@@ -1,0 +1,23 @@
+Nem todo cliente vale o mesmo. E tratar todos igual é deixar dinheiro na mesa.
+
+O LTV, o valor que um cliente deixa ao longo do relacionamento, é uma média. E médias enganam: misturam quem compra todo mês com quem comprou uma vez e sumiu. O RFV olha cliente por cliente, com três perguntas:
+R, recência: quando foi a última compra?
+F, frequência: com que frequência compra?
+V, valor: quanto gasta?
+Cada cliente recebe uma nota de 1 a 5 em cada uma. Cruzando as notas, a base se divide em quatro grupos:
+
+VIP: comprou há pouco, compra com frequência e gasta mais.
+Novo: comprou há pouco, mas poucas vezes.
+Passivo: já comprou muito, mas faz tempo.
+Sob risco: os piores indicadores, com alto risco de abandonar.
+
+Cada grupo pede uma ação. Nos VIPs, o que eles têm em comum vira o filtro pra segmentar o remarketing e os públicos semelhantes (lookalike). Em quem está sob risco, o trabalho é entender por que a pessoa parou de comprar e criar estratégias de retenção. O objetivo é levar cada vez mais gente pro quadrante VIP.
+
+Um detalhe que muita empresa ignora: cliente que sumiu e voltou não é recompra. Ele custou um novo CAC. Por isso cada negócio precisa definir quando um cliente está perdido. Num app de transporte, 20 dias sem usar já pode contar como churn. Numa assinatura, é quando a pessoa cancela. No seu negócio, o critério é seu, mas precisa existir.
+
+Resumo: seus VIPs mostram pra quem anunciar.
+
+Pra achar mais clientes como os seus melhores, o material gratuito Venda para o Público Certo traz uma metodologia pra identificar, qualificar e falar com o cliente ideal: o que é Product-Market Fit (com os casos Netflix e Slack), as 7 ações pra chegar lá, como ler a curva de retenção e um diagnóstico gratuito com plano de ação.
+
+Acesse Venda para o Público Certo: https://www.v4company.com/recursos/materiais-ricos/venda-para-o-publico-certo
+O link também está fixado no primeiro comentário.

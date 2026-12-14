@@ -1,0 +1,13 @@
+CHECAGEM CONTRA O LIVRO
+
+OK · CAC = (custo de marketing + custo de venda) / total de novos clientes no período, "como mídia e comissão de vendedores" (p. 127).
+
+CORRIGIDO · Calçados: R$ 10 mil de mídia + R$ 8 mil de comissão, 376 clientes novos. O livro imprime R$ 47,80; a conta dá R$ 47,87 (p. 127 e 128). Slide usa 47,87.
+
+NOTA · Conta nossa sobre o exemplo do livro: só com a mídia, 10.000 / 376 = R$ 26,60; 47,87 / 26,60 = 1,80, ou 80% a mais. "Bonito demais" é a consequência dessa conta.
+
+OK · R$ 6 mil por trimestre, 60 clientes novos, CAC de R$ 100 (p. 210).
+
+OK · Canal com CAC mais baixo não é necessariamente sucesso: se o cliente dessa fonte fica pouco, o LTV é baixo e o canal pode não ser bom; calcular o ROI de cada canal, ROI = LTV / CAC (p. 129).
+
+OK · Plano de ROI está em v4company.com/recursos/materiais-ricos.

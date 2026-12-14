@@ -1,0 +1,15 @@
+{
+ "tipo": "capa",
+ "codigo": "00",
+ "titulo": "O Cientista do Marketing Digital",
+ "acento": "diagramas do livro",
+ "sub": "Livro do Dener Lippert, fundador da V4 (Editora Gente). Aqui estão todas as figuras com a página do PDF, o que cada uma ensina e como vira carrossel.",
+ "capa_img": "../estudos/livros/cientista_do_marketing/figuras/p001_1.jpeg",
+ "ficha": [
+  {"rot": "Como ler", "txt": "Página = página do PDF (o ebook não tem número impresso). Texto de cada página em dados/texto_paginas.json."},
+  {"rot": "Mapa dos capítulos (página do PDF)", "txt": "Introdução 17 · Cap. 1 Sem resultados 23 · Cap. 2 A melhor alavanca 38 · Cap. 3 Alinhando a visão 53 · Cap. 4 Cientista do Marketing Digital 73", "mono": true},
+  {"rot": "O que tem aqui", "txt": "25 figuras em 5 folhas: Método e visão · A conta do canal · Retenção · Campanhas · Matemarketing."},
+  {"rot": "Conceitos só em texto que também rendem carrossel", "txt": "As 9 leis do marketing (p. 65) · Operacional x estratégico (p. 55) · Os vieses da economia comportamental (p. 81 a 91)", "cor": "vermelho"},
+  {"rot": "Outras imagens (não são conceito)", "txt": "Capa (p. 1) e folha de rosto (p. 3).", "cor": "cinza"}
+ ]
+}

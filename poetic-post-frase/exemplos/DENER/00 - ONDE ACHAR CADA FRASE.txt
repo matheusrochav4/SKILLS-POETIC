@@ -1,0 +1,102 @@
+ONDE ACHAR CADA FRASE · Dener Lippert
+Cards de frase (PNG 1080x1350) e o ponto exato de cada um na transcrição da palestra.
+
+COMO USAR
+  - Abra a transcrição indicada e procure (Ctrl+F) o tempo entre colchetes, ex: [00:17:44].
+  - O tempo é o do arquivo de vídeo original da palestra (o mesmo da linha da transcrição).
+  - "Fala original" é o trecho literal da transcrição; o card às vezes enxuga a frase.
+
+TRANSCRIÇÕES NESTA PASTA
+  M&GA Day 05/10 ... Transcrição - Dener - MGA 05.10 - parte 1 (C4137).txt
+  G4 Valley 2026 ... Transcrição - Dener Lippert - G4 Valley 2026 (TARDE 05).txt
+  M&GA Day 12/10 ... Transcrição - Dener - MGA 12.10 - parte 1 (C4150).txt
+                     Transcrição - Dener - MGA 12.10 - parte 2 (audio tratado, comeca em 01h48m25s).txt
+                     (a parte 2 é o fim da palestra; nenhuma frase saiu dela)
+
+==============================================================================
+M&GA DAY 05/10  ·  vídeo C4137S03.MP4  ·  Transcrição - Dener - MGA 05.10 - parte 1 (C4137).txt
+==============================================================================
+
+Dener Lippert - MGA Day 05-10 - 01.png
+  Card: O papel do marketing não é fazer posts bonitos. É entregar mais retorno sobre o capital investido.
+  Onde: [00:17:44] até [00:17:55]
+  Fala original: "O papel do marketing não é fazer posts bonitos, não é fazer uma marca bonita. O papel do marketing é usar eventualmente esses recursos pra entregar mais retorno sobre o capital investido."
+
+Dener Lippert - MGA Day 05-10 - 02.png
+  Card: Receita e nada é a mesma coisa. Preciso produzir margem.
+  Onde: [00:23:23]
+  Fala original: "Dado que esse é o objetivo, eu não posso só produzir receita. Receita e nada, tanto faz, né? Receita e nada é a mesma coisa. Preciso produzir margem."
+
+Dener Lippert - MGA Day 05-10 - 03.png
+  Card: Mídia é carne de vaca, é commodity, qualquer um compra. A diferença de você tirar mais ou menos tá em todas as outras etapas.
+  Onde: [00:37:56]
+  Fala original: "Exposição, que é a última prioridade, que é mídia, é carne de vaca, é commodity, qualquer um compra. A diferença de você tirar mais ou menos tá em todas as outras etapas."
+
+Dener Lippert - MGA Day 05-10 - 04.png
+  Card: No fim, o nosso papel como marketeiro é reduzir o tempo entre a atenção e a ação.
+  Onde: [00:36:52]
+  Fala original: "Agora, se tu tem dez cliques ou cem cliques, vai depender da qualidade de como você desperta a atenção. No fim, o nosso papel como marketeiro é reduzir o tempo entre a atenção e a ação."
+
+Dener Lippert - MGA Day 05-10 - 05.png
+  Card: O que faz a gente ter um burnout é a gente querer otimizar todas as coisas ao mesmo tempo.
+  Onde: [00:08:25] (primeira vez) e [00:09:11] (ele repete o fim da frase)
+  Fala original: "Essas N coisas, o pior problema, o que faz a gente ter um burnout, é a gente querer otimizar todas elas ao mesmo tempo." ... "É a gente querer otimizar todas as coisas ao mesmo tempo."
+  Obs.: o card no pen.dev marca 00:08:39; o ponto certo é 00:08:25.
+
+==============================================================================
+G4 VALLEY 2026  ·  vídeo 26_VALLEY_DIA_01_TARDE_05.mp4  ·  Transcrição - Dener Lippert - G4 Valley 2026 (TARDE 05).txt
+==============================================================================
+
+Dener Lippert - G4 Valley 2026 - 01.png
+  Card: Eleição não constrói país. Adquirir clientes não constrói valor de verdade.
+  Onde: [00:10:45]
+  Fala original: "Só a entrega, só o governo, de fato, vai fazer a gente construir um resultado substancial. Eleição não constrói país. Adquirir clientes não constrói valor de verdade."
+
+Dener Lippert - G4 Valley 2026 - 02.png
+  Card: Tá cheio de gente com muito seguidor que não produz nenhuma receita. Tá cheio de anônimos que produzem muita receita, muita margem, muito lucro.
+  Onde: [00:12:57]
+  Fala original: "Tá cheio de gente com muito seguidor que não produz nenhuma receita. Tá cheio de anônimos nessa plateia que produz muita receita, muita margem, muito lucro."
+
+Dener Lippert - G4 Valley 2026 - 03.png
+  Card: Mais audiência custa dinheiro. Custo destrói margem.
+  Onde: [00:20:35]
+  Fala original: "Ele começa de awareness, de exposição, de mais audiência. Só que mais audiência custa dinheiro. Custo destrói margem."
+
+Dener Lippert - G4 Valley 2026 - 04.png
+  Card: Duvido que não seja mais fácil cobrar 1% a mais do que adquirir um novo cliente.
+  Onde: [00:40:34]
+  Fala original: "Duvido que você não consiga cobrar um por cento a mais. Duvido que não seja mais fácil cobrar um por cento a mais do que adquirir um novo cliente."
+
+Dener Lippert - G4 Valley 2026 - 05.png
+  Card: A gente fica gastando mais energia procurando clientes do que tentando encontrar um produto melhor pro cliente que a gente já tem.
+  Onde: [00:35:00]
+  Fala original: "A gente fica gastando mais energia procurando clientes do que tentando encontrar um produto melhor pro cliente que a gente já tem."
+
+==============================================================================
+M&GA DAY 12/10  ·  vídeo C4150_recuperado.mp4  ·  Transcrição - Dener - MGA 12.10 - parte 1 (C4150).txt
+==============================================================================
+
+Dener Lippert - MGA Day 12-10 - 01.png
+  Card: Eu acho que não existe jogo pra pequeno. Se é pra ser pequeno, vende.
+  Onde: [01:21:51]
+  Fala original: "Eu acho que não existe jogo pra pequeno. Se é pra ser pequeno, vende. Porque o mercado é muito cruel."
+
+Dener Lippert - MGA Day 12-10 - 02.png
+  Card: O mais conhecido vence uma batalha, não vence a guerra. Quem vence a guerra é quem tem o melhor produto.
+  Onde: [00:44:52]
+  Fala original: "Que o mais conhecido vence o melhor. Ele vence uma batalha, não vence a guerra. Quem vence a guerra é quem tem o melhor produto."
+
+Dener Lippert - MGA Day 12-10 - 03.png
+  Card: A Blockbuster tinha uma cultura mega forte. Foi uma empresa de 5 bilhões de dólares, depois virou zero. A mesma cultura.
+  Onde: [00:40:30] até [00:40:36]
+  Fala original: "A Blockbuster tinha uma cultura mega forte, foi uma empresa de cinco bilhões de dólares, depois virou zero. A mesma cultura. Aí que é o detalhe, era a mesma cultura."
+
+Dener Lippert - MGA Day 12-10 - 04.png
+  Card: Todos os setores no Brasil são um monte de amador. Só ser o mais profissional já vai te fazer cem milhões.
+  Onde: [01:26:36] até [01:26:46]
+  Fala original: "Todos os setores no Brasil é um monte de amador. Quais são profissionais? Meia dúzia de setores são profissionais (...) só ser o mais profissional já vai te fazer cem milhões mais."
+
+Dener Lippert - MGA Day 12-10 - 05.png
+  Card: Tu não precisa de mais clientes, precisa de clientes pagando mais.
+  Onde: [01:37:28]  (resposta a uma pergunta da plateia)
+  Fala original: "A maior empresa B2B do Brasil é a que atende um conceito de poucos clientes (...). Então, tu não precisa de mais clientes, precisa de clientes pagando mais."

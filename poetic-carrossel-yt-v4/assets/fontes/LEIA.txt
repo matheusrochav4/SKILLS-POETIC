@@ -1,0 +1,2 @@
+Inter (Rasmus Andersson, rsms.me/inter), licença SIL Open Font License 1.1 (openfontlicense.org).
+Usada pelo negrito.py pra medir a quebra de linha igual ao pen.dev.

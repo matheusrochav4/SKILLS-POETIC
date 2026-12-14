@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+package-lock.json
+.env
+*.montar.js
+*.final.js
+*.figma.js
+figma_plugin/
+_artlab/
